@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools for Content Marketing 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0d0d0d;
+    --paper: #f5f0e8;
+    --cream: #ede8da;
+    --accent: #c8421e;
+    --accent2: #2a5f4a;
+    --gold: #c9a84c;
+    --muted: #7a7060;
+    --rule: #c8bfaa;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-bottom: 3px double var(--rule);
+    padding: 32px 40px 24px;
+    text-align: center;
+    background: var(--paper);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: repeating-linear-gradient(90deg, var(--accent) 0, var(--accent) 20px, var(--ink) 20px, var(--ink) 40px);
+  }
+
+  .issue-line {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  .masthead h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .subtitle {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+    margin-top: 14px;
+    text-transform: uppercase;
+  }
+
+  .rule-ornament {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    margin: 16px 0 8px;
+  }
+
+  .rule-ornament span { height: 1px; width: 80px; background: var(--rule); display: block; }
+  .rule-ornament i { color: var(--gold); font-style: normal; font-size: 14px; }
+
+  /* INTRO STRIP */
+  .intro-strip {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .intro-strip strong { color: var(--gold); }
+
+  /* GRID LAYOUT */
+  .page {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 48px 40px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 12px;
+  }
+
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--rule);
+    line-height: 1;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  /* TOOL CARDS */
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 2px;
+    background: var(--rule);
+    border: 2px solid var(--rule);
+    margin-bottom: 48px;
+  }
+
+  .tool-card {
+    background: var(--paper);
+    padding: 28px;
+    cursor: pointer;
+    transition: background 0.15s;
+    position: relative;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.5s forwards;
+  }
+
+  .tool-card:hover { background: var(--cream); }
+
+  .tool-card.active { background: var(--ink); color: var(--paper); }
+  .tool-card.active .tool-tag { background: var(--accent); color: white; }
+  .tool-card.active .tool-desc { color: #ccc; }
+  .tool-card.active .when-label { color: var(--gold); }
+  .tool-card.active .tool-icon { background: rgba(255,255,255,0.1); color: var(--gold); }
+
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .tool-card:nth-child(1) { animation-delay: 0.05s; }
+  .tool-card:nth-child(2) { animation-delay: 0.10s; }
+  .tool-card:nth-child(3) { animation-delay: 0.15s; }
+  .tool-card:nth-child(4) { animation-delay: 0.20s; }
+  .tool-card:nth-child(5) { animation-delay: 0.25s; }
+  .tool-card:nth-child(6) { animation-delay: 0.30s; }
+  .tool-card:nth-child(7) { animation-delay: 0.35s; }
+  .tool-card:nth-child(8) { animation-delay: 0.40s; }
+  .tool-card:nth-child(9) { animation-delay: 0.45s; }
+  .tool-card:nth-child(10) { animation-delay: 0.50s; }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+
+  .tool-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--cream);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .tool-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    background: var(--cream);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    color: var(--muted);
+  }
+
+  .tool-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .tool-subtitle {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .tool-card.active .tool-subtitle { color: #f0855a; }
+
+  .tool-desc {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+
+  .when-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  .when-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .when-list li {
+    font-size: 12px;
+    padding: 3px 0 3px 14px;
+    position: relative;
+    line-height: 1.4;
+  }
+
+  .when-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 10px;
+  }
+
+  .tool-card.active .when-list li::before { color: var(--gold); }
+
+  /* QUICK REFERENCE TABLE */
+  .quick-ref {
+    background: var(--cream);
+    border: 2px solid var(--rule);
+    padding: 36px;
+    margin-bottom: 48px;
+  }
+
+  .quick-ref h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  .ref-table th {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 8px 12px;
+    text-align: left;
+    border-bottom: 2px solid var(--rule);
+  }
+
+  .ref-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+
+  .ref-table tr:last-child td { border-bottom: none; }
+  .ref-table tr:hover td { background: rgba(200,66,30,0.04); }
+
+  .stage-badge {
+    display: inline-block;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .stage-ideation { background: #e8f5e9; color: #2a5f4a; }
+  .stage-creation { background: #fff3e0; color: #b35b00; }
+  .stage-optimization { background: #fce4ec; color: #c8421e; }
+  .stage-distribution { background: #e3f2fd; color: #1565c0; }
+  .stage-analysis { background: #f3e5f5; color: #6a1b9a; }
+
+  .tool-name-ref {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 3px double var(--rule);
+    padding: 24px 40px;
+    text-align: center;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="issue-line">Content Marketing Intelligence · Vol. 1 · 2026 Edition</div>
+  <h1>The <em>AI Tool</em><br>Field Guide</h1>
+  <div class="rule-ornament">
+    <span></span><i>✦</i><span></span>
+  </div>
+  <div class="subtitle">10 Essential Tools · When to Use Each · For Content Marketers</div>
+</header>
+
+<div class="intro-strip">
+  <span>The right tool at the right stage.</span>
+  <strong>Click any card to expand.</strong>
+  <span>Organized by workflow stage.</span>
+</div>
+
+<div class="page">
+
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <span class="section-title">Your 10-Tool Stack for 2026</span>
+  </div>
+
+  <div class="tools-grid" id="toolsGrid">
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">🧠</div>
+        <span class="tool-tag stage-ideation">Ideation</span>
+      </div>
+      <div class="tool-name">Claude</div>
+      <div class="tool-subtitle">Strategic Thinking & Long-Form</div>
+      <div class="tool-desc">Best-in-class for nuanced reasoning, brand voice matching, and long-form drafts. Handles 200K+ token context windows — entire content strategies in one session.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Drafting whitepapers, thought leadership, and research reports</li>
+        <li>Building content briefs and editorial frameworks</li>
+        <li>Repurposing long content into multiple formats</li>
+        <li>You need nuanced brand voice consistency</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">⚡</div>
+        <span class="tool-tag stage-creation">Creation</span>
+      </div>
+      <div class="tool-name">ChatGPT</div>
+      <div class="tool-subtitle">Rapid Iteration & Ideation</div>
+      <div class="tool-desc">GPT-4o excels at quick copy variations, email sequences, and social captions. The built-in image generation (DALL-E) makes it a one-stop shop for visual content too.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Generating 10 headline variations fast</li>
+        <li>Creating social media caption batches</li>
+        <li>Pairing copy with quick images in one tool</li>
+        <li>Testing message angles before full production</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">🔍</div>
+        <span class="tool-tag stage-ideation">Research</span>
+      </div>
+      <div class="tool-name">Perplexity</div>
+      <div class="tool-subtitle">Real-Time Research & Sourcing</div>
+      <div class="tool-desc">Live internet access with citations. The only AI tool that keeps your content factually current and provides sources you can actually link to — critical for credibility.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Researching trending topics and current statistics</li>
+        <li>Finding citable sources for claims</li>
+        <li>Competitive research and industry news monitoring</li>
+        <li>Fact-checking before publishing</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">🖼️</div>
+        <span class="tool-tag stage-creation">Visual</span>
+      </div>
+      <div class="tool-name">Midjourney</div>
+      <div class="tool-subtitle">Premium Visual Content</div>
+      <div class="tool-desc">Still the gold standard for photorealistic and artistic imagery. V7 produces brand-consistent hero images, editorial illustrations, and social assets that stop the scroll.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Creating hero images for blog posts and landing pages</li>
+        <li>Building a consistent visual brand aesthetic</li>
+        <li>Generating editorial-style photography stand-ins</li>
+        <li>Producing eye-catching social visuals</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">🎬</div>
+        <span class="tool-tag stage-creation">Video</span>
+      </div>
+      <div class="tool-name">Runway ML</div>
+      <div class="tool-subtitle">AI Video Generation & Editing</div>
+      <div class="tool-desc">Text-to-video and image-to-video that's finally production-ready. Gen-3 Alpha creates short brand videos, product demos, and social reels without a film crew.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Creating short-form video for social (Reels, TikTok, Shorts)</li>
+        <li>Generating b-roll footage for product content</li>
+        <li>Animating static brand assets</li>
+        <li>Prototyping video concepts before full production</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">📈</div>
+        <span class="tool-tag stage-optimization">SEO</span>
+      </div>
+      <div class="tool-name">Surfer SEO</div>
+      <div class="tool-subtitle">Content Optimization for Search</div>
+      <div class="tool-desc">Combines AI writing with real-time SERP analysis. Scores your content against top-ranking pages and tells you exactly what to add, cut, or adjust for ranking.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Writing blog content targeted at specific keywords</li>
+        <li>Auditing existing content that has dropped in rankings</li>
+        <li>Building content clusters and pillar pages</li>
+        <li>Briefing freelance writers with SEO guardrails</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">🎙️</div>
+        <span class="tool-tag stage-creation">Audio</span>
+      </div>
+      <div class="tool-name">ElevenLabs</div>
+      <div class="tool-subtitle">AI Voice & Audio Content</div>
+      <div class="tool-desc">Hyper-realistic AI voices for podcasts, video voiceovers, and audio branding. Clone your brand voice once and scale narration across every content format.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Converting blog posts into audio articles</li>
+        <li>Creating podcast intros, ads, and narration at scale</li>
+        <li>Producing multilingual content without re-recording</li>
+        <li>Adding consistent brand narration to video content</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">✉️</div>
+        <span class="tool-tag stage-distribution">Distribution</span>
+      </div>
+      <div class="tool-name">Jasper</div>
+      <div class="tool-subtitle">Brand-Trained Campaign Copy</div>
+      <div class="tool-desc">Enterprise-grade with brand voice training and direct integrations into CMS, email, and ad platforms. Best for teams needing compliance guardrails and consistent output at volume.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Running high-volume email marketing campaigns</li>
+        <li>Managing multi-channel content with brand guardrails</li>
+        <li>Coordinating content across a large marketing team</li>
+        <li>Producing ad copy at scale with A/B variants</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">📊</div>
+        <span class="tool-tag stage-analysis">Analytics</span>
+      </div>
+      <div class="tool-name">HubSpot AI</div>
+      <div class="tool-subtitle">Performance & Attribution</div>
+      <div class="tool-desc">AI layered across the full CRM and CMS. Predicts content performance, surfaces which content drives pipeline, and auto-generates follow-up sequences based on engagement.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Connecting content performance to revenue outcomes</li>
+        <li>Automating lead nurture based on content consumption</li>
+        <li>Getting AI-driven content recommendations per persona</li>
+        <li>Reporting ROI of content to leadership</li>
+      </ul>
+    </div>
+
+    <div class="tool-card" onclick="toggle(this)">
+      <div class="card-top">
+        <div class="tool-icon">🎨</div>
+        <span class="tool-tag stage-creation">Design</span>
+      </div>
+      <div class="tool-name">Canva AI</div>
+      <div class="tool-subtitle">On-Brand Visual Production</div>
+      <div class="tool-desc">Magic Studio makes templated design truly scalable. With brand kits loaded, non-designers can produce on-brand social graphics, presentations, and documents in minutes.</div>
+      <div class="when-label">Use it when</div>
+      <ul class="when-list">
+        <li>Enabling your whole team (not just designers) to create content</li>
+        <li>Producing social graphics, carousels, and infographics at volume</li>
+        <li>Resizing and repurposing designs across platforms automatically</li>
+        <li>Creating decks and reports with consistent branding</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- QUICK REFERENCE TABLE -->
+  <div class="quick-ref">
+    <h2>Quick Reference: Tool × Stage Matrix</h2>
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Tool</th>
+          <th>Primary Stage</th>
+          <th>Best For in One Line</th>
+          <th>Avoid When</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>01</td>
+          <td><span class="tool-name-ref">Claude</span></td>
+          <td><span class="stage-badge stage-ideation">Ideation · Creation</span></td>
+          <td>Long-form, nuanced strategy & brand voice</td>
+          <td>You need live web data or images</td>
+        </tr>
+        <tr>
+          <td>02</td>
+          <td><span class="tool-name-ref">ChatGPT</span></td>
+          <td><span class="stage-badge stage-creation">Creation</span></td>
+          <td>Fast copy variations + quick visuals</td>
+          <td>Deep analytical thinking or very long docs</td>
+        </tr>
+        <tr>
+          <td>03</td>
+          <td><span class="tool-name-ref">Perplexity</span></td>
+          <td><span class="stage-badge stage-ideation">Research</span></td>
+          <td>Real-time facts with citable sources</td>
+          <td>Creative writing or brand copywork</td>
+        </tr>
+        <tr>
+          <td>04</td>
+          <td><span class="tool-name-ref">Midjourney</span></td>
+          <td><span class="stage-badge stage-creation">Visual Creation</span></td>
+          <td>Premium editorial and brand imagery</td>
+          <td>You need editable vector or template files</td>
+        </tr>
+        <tr>
+          <td>05</td>
+          <td><span class="tool-name-ref">Runway ML</span></td>
+          <td><span class="stage-badge stage-creation">Video Creation</span></td>
+          <td>AI-generated short-form video content</td>
+          <td>Long-form video or precise narrative control</td>
+        </tr>
+        <tr>
+          <td>06</td>
+          <td><span class="tool-name-ref">Surfer SEO</span></td>
+          <td><span class="stage-badge stage-optimization">Optimization</span></td>
+          <td>Data-driven SEO scoring & content briefs</td>
+          <td>Branded content not targeting search</td>
+        </tr>
+        <tr>
+          <td>07</td>
+          <td><span class="tool-name-ref">ElevenLabs</span></td>
+          <td><span class="stage-badge stage-creation">Audio Creation</span></td>
+          <td>Scalable AI voice for audio & video</td>
+          <td>Content requiring authentic human stories</td>
+        </tr>
+        <tr>
+          <td>08</td>
+          <td><span class="tool-name-ref">Jasper</span></td>
+          <td><span class="stage-badge stage-distribution">Distribution</span></td>
+          <td>Brand-safe copy at enterprise volume</td>
+          <td>Small teams or one-off creative projects</td>
+        </tr>
+        <tr>
+          <td>09</td>
+          <td><span class="tool-name-ref">HubSpot AI</span></td>
+          <td><span class="stage-badge stage-analysis">Analysis</span></td>
+          <td>Content-to-revenue attribution + automation</td>
+          <td>Pure content creation without CRM context</td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td><span class="tool-name-ref">Canva AI</span></td>
+          <td><span class="stage-badge stage-creation">Design</span></td>
+          <td>On-brand visual production for whole teams</td>
+          <td>Highly custom or premium visual campaigns</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<footer>
+  2026 Content Marketing AI Field Guide · Click cards above to explore · Updated for current capabilities
+</footer>
+
+<script>
+  function toggle(card) {
+    const wasActive = card.classList.contains('active');
+    document.querySelectorAll('.tool-card').forEach(c => c.classList.remove('active'));
+    if (!wasActive) card.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
